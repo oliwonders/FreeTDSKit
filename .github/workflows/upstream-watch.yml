@@ -105,7 +105,9 @@ jobs:
           set -euo pipefail
           freetds=$(sed -n 's/^FREETDS_VERSION="\(.*\)"$/\1/p' Support/buildandlinkfreetds.sh)
           for binary in Frameworks/FreeTDS.xcframework/*/FreeTDS.framework/FreeTDS; do
-            strings "$binary" | grep -qF "freetds v$freetds" \
+            # Not `strings | grep -q`: grep exits on the first match, strings
+            # dies writing to the closed pipe, and pipefail turns that into a failure.
+            grep -qaF "freetds v$freetds" "$binary" \
               || { echo "❌ $binary doesn't report FreeTDS $freetds"; exit 1; }
           done
           echo "✅ every slice reports FreeTDS $freetds"
