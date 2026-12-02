@@ -27,10 +27,10 @@
     <key>DTPlatformName</key>
     <string>macosx</string>
     <key>DTPlatformVersion</key>
-    <string>15.5</string>
+    <string>27.2</string>
     <key>DTSDKName</key>
-    <string>macosx15.5</string>
+    <string>macosx27.2</string>
     <key>DTSDKBuild</key>
-    <string>24F74</string>
+    <string>26B118</string>
 </dict>
 </plist>

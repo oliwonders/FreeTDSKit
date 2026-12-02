@@ -32,10 +32,10 @@
     <key>DTPlatformName</key>
     <string>iphoneos</string>
     <key>DTPlatformVersion</key>
-    <string>18.5</string>
+    <string>27.2</string>
     <key>DTSDKName</key>
-    <string>iphoneos18.5</string>
+    <string>iphoneos27.2</string>
     <key>DTSDKBuild</key>
-    <string>22F76</string>
+    <string>24B8118</string>
 </dict>
 </plist>
