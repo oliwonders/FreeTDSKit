@@ -19,14 +19,14 @@ set -euo pipefail
 
 MACOSX_DEPLOYMENT_TARGET="15.0"
 IPHONEOS_DEPLOYMENT_TARGET="17.0"
-OPENSSL_VERSION="3.5.9"
-FREETDS_VERSION="1.5.21"
+OPENSSL_VERSION="3.5.10"
+FREETDS_VERSION="1.6"
 # SHA-256 of each source tarball. Update alongside the version, from a source
 # other than the download itself: openssl.org/source/<tarball>.sha256 (also on
 # the GitHub release), and freetds.org/files/stable/<tarball>.md5 cross-checked
 # against a second download.
-OPENSSL_SHA256="603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a"
-FREETDS_SHA256="343c69361801283818750d66f824a655f4c48344643eb253e2b12b2dcf50a0e7"
+OPENSSL_SHA256="809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
+FREETDS_SHA256="9d43a7d7bcec9d580b87ecaccd53a41f8ab77fe4d01406346939f47a62ddc868"
 # Each platform becomes one slice of the XCFramework.
 PLATFORMS=(macos ios iossimulator)
 

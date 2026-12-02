@@ -113,6 +113,9 @@ extern "C"
 #define BCPLABELED 5
 #define BCPHINTS 6
 
+/* FreeTDS-specific BCP options */
+#define BCPDRYRUN 1001
+
 #define DBCMDNONE 0
 #define DBCMDPEND 1
 #define DBCMDSENT 2
@@ -921,6 +924,7 @@ DBINT dbvarylen(DBPROCESS * dbproc, int column);
 				/* cf. doc/dblib_errors.txt for more iconv error values. */
 				/* Reserve a few slots for other iconv-related issues. */
 #define SYBETDSVER	 2410 	/* Cannot bcp with TDSVER < 5.0 */
+#define SYBEICONVPARTIAL 2433	/* Illegal byte sequence encountered, data ends with an incomplete multibyte sequence */
 #define SYBEPORT	 2500	/* Both port and instance specified */
 #define SYBESYNC        20001	/* Read attempted while out of synchronization with SQL Server. */
 #define SYBEFCON        20002	/* SQL Server connection failed. */
@@ -1323,6 +1327,7 @@ RETCODE bcp_colfmt_ps(DBPROCESS * dbproc, int host_column, int host_type, int ho
 RETCODE bcp_colptr(DBPROCESS * dbproc, BYTE * colptr, int table_column);
 RETCODE bcp_control(DBPROCESS * dbproc, int field, DBINT value);
 int bcp_getbatchsize(DBPROCESS * dbproc); /* FreeTDS only */
+int bcp_gethostcolcount(DBPROCESS * dbproc);	/* FreeTDS only */
 RETCODE bcp_exec(DBPROCESS * dbproc, DBINT * rows_copied);
 DBBOOL bcp_getl(LOGINREC * login);
 RETCODE bcp_options(DBPROCESS * dbproc, int option, BYTE * value, int valuelen);

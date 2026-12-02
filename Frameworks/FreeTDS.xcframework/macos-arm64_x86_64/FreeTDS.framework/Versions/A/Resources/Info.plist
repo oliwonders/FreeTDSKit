@@ -15,9 +15,9 @@
     <key>CFBundlePackageType</key>
     <string>FMWK</string>
     <key>CFBundleShortVersionString</key>
-    <string>1.5.21</string>
+    <string>1.6</string>
     <key>CFBundleVersion</key>
-    <string>1.5.21</string>
+    <string>1.6</string>
     <key>CFBundleSupportedPlatforms</key>
     <array>
         <string>MacOSX</string>
@@ -27,10 +27,10 @@
     <key>DTPlatformName</key>
     <string>macosx</string>
     <key>DTPlatformVersion</key>
-    <string>27.2</string>
+    <string>15.5</string>
     <key>DTSDKName</key>
-    <string>macosx27.2</string>
+    <string>macosx15.5</string>
     <key>DTSDKBuild</key>
-    <string>26B118</string>
+    <string>24F74</string>
 </dict>
 </plist>
