@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/FreeTDS.framework/FreeTDS</key>
 		<data>
-		VpKOPQWyXix50Vq8s6ys4BaMVsw=
+		d/cmxr4UcK3TNU6bkxpQ7PTepC4=
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/bkpublic.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/cspublic.h</key>
 		<data>
-		+Guvj7pd58Xwd6U7kISxnQZj/mQ=
+		AHAPFJS1f8DJFT0UMB3Qu4o4n9w=
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/cstypes.h</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/sqldb.h</key>
 		<data>
-		v1W9yRvq0/LS2E/9rXtTV+UhpeY=
+		UJB8yoOyQmVgTP0UQ/lRMQwdimQ=
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/sqlfront.h</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/sybdb.h</key>
 		<data>
-		0WYx/2hGt7vy1900dHHpHlD3DXM=
+		MdU9My2sWm2WmBOcMbpKn4BMjV4=
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/syberror.h</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/tds_sysdep_public.h</key>
 		<data>
-		TOP2GTlPMawS/fNOyjoOHYpXj/Y=
+		ofojGyNSM2SoJlwQ3PE5wPFP9ZM=
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Info.plist</key>
 		<data>
-		lWa4P1C6Zvcxnp4YirWbaE5PHX4=
+		PD3kmNkJOdyePeSfoyRDm2NBa0E=
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Modules/module.modulemap</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>ios-arm64/FreeTDS.framework/_CodeSignature/CodeResources</key>
 		<data>
-		pj05/yD5oP6w5dz3ExNivS9yoVA=
+		gYbMoqw6+uS0D5clbzFBdqxZR6U=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/FreeTDS</key>
 		<data>
-		e/KgKyfTrlbvcbctw+yzhJeP+/M=
+		MMCBb6GuVSQwALZij1VAMV/53/A=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/bkpublic.h</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/cspublic.h</key>
 		<data>
-		+Guvj7pd58Xwd6U7kISxnQZj/mQ=
+		AHAPFJS1f8DJFT0UMB3Qu4o4n9w=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/cstypes.h</key>
 		<data>
@@ -86,7 +86,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/sqldb.h</key>
 		<data>
-		v1W9yRvq0/LS2E/9rXtTV+UhpeY=
+		UJB8yoOyQmVgTP0UQ/lRMQwdimQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/sqlfront.h</key>
 		<data>
@@ -94,7 +94,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/sybdb.h</key>
 		<data>
-		0WYx/2hGt7vy1900dHHpHlD3DXM=
+		MdU9My2sWm2WmBOcMbpKn4BMjV4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/syberror.h</key>
 		<data>
@@ -106,11 +106,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/tds_sysdep_public.h</key>
 		<data>
-		TOP2GTlPMawS/fNOyjoOHYpXj/Y=
+		ofojGyNSM2SoJlwQ3PE5wPFP9ZM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Info.plist</key>
 		<data>
-		GM92yoYKf1MPVT4Mt0VNVLLnyV8=
+		cOL7GKcrY6JskzTzI41UzvxRCzY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Modules/module.modulemap</key>
 		<data>
@@ -122,11 +122,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/_CodeSignature/CodeResources</key>
 		<data>
-		1wbJbvDP6fdNYMcJl4aH9DKWDMI=
+		/bswes4R6veQWsGdcS6us7BR/uo=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/FreeTDS</key>
 		<data>
-		5fTKccZgRee9G2h1DmgogZC9JkY=
+		shf9/Ps5aBYEoyfJbiEcm7z9ZWs=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/bkpublic.h</key>
 		<data>
@@ -134,7 +134,7 @@
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/cspublic.h</key>
 		<data>
-		+Guvj7pd58Xwd6U7kISxnQZj/mQ=
+		AHAPFJS1f8DJFT0UMB3Qu4o4n9w=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/cstypes.h</key>
 		<data>
@@ -146,7 +146,7 @@
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/sqldb.h</key>
 		<data>
-		v1W9yRvq0/LS2E/9rXtTV+UhpeY=
+		UJB8yoOyQmVgTP0UQ/lRMQwdimQ=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/sqlfront.h</key>
 		<data>
@@ -154,7 +154,7 @@
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/sybdb.h</key>
 		<data>
-		0WYx/2hGt7vy1900dHHpHlD3DXM=
+		MdU9My2sWm2WmBOcMbpKn4BMjV4=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/syberror.h</key>
 		<data>
@@ -166,7 +166,7 @@
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/tds_sysdep_public.h</key>
 		<data>
-		TOP2GTlPMawS/fNOyjoOHYpXj/Y=
+		ofojGyNSM2SoJlwQ3PE5wPFP9ZM=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Modules/module.modulemap</key>
 		<data>
@@ -174,7 +174,7 @@
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Resources/Info.plist</key>
 		<data>
-		rQro2VGb0wm9kRsL1xzVQQzroRE=
+		0+V58yq+hitYWaaZUx5lWws371M=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -182,7 +182,7 @@
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<data>
-		CfVLKuxRuFGbdy0HA8CE/i4Cdhs=
+		r3OpmUe5IQxcX5yrbOLBjl9Vjzk=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -191,7 +191,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			oXMrav2zspz84UL80ATgedSYfJcAN7dkrFb5trxBVhs=
+			ttMec7PS/3baCg9if9PkfXdDNpsrBIruyzzwG3yZN0Q=
 			</data>
 		</dict>
 		<key>ios-arm64/FreeTDS.framework/Headers/bkpublic.h</key>
@@ -205,7 +205,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wi8dJ9WGi1syWG37rya+9HKb5Sw7Nnjva/60On7jenk=
+			wViNqdtqFwcOssMwT3vZfc0cGMMVdwfwLouRK4ggEck=
 			</data>
 		</dict>
 		<key>ios-arm64/FreeTDS.framework/Headers/cstypes.h</key>
@@ -226,7 +226,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q2PJAdEmkRi+uR5I+ygUttGXD6k+iZDz5LBdTp7TqJo=
+			9yz8tC9KEj3NTlJdenH6WpBU2P78jWJX1QNBkAViZMs=
 			</data>
 		</dict>
 		<key>ios-arm64/FreeTDS.framework/Headers/sqlfront.h</key>
@@ -240,7 +240,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			td1FG/90YUDOsInYcKdAoyutY8KRqlKpdkOoKFVJM5k=
+			3cl9G7a62X/C+9L6CJJtIY7dAaRT+k+4SYh92PZgUf0=
 			</data>
 		</dict>
 		<key>ios-arm64/FreeTDS.framework/Headers/syberror.h</key>
@@ -261,14 +261,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			J8yLU5AKzhkhszmpZGeNIMoLiJCFQ217z0Jd+/mGhB0=
+			CjRONfaN1hR8+XJEdc5uw9taqJM1G1Tqb36I2ESctOs=
 			</data>
 		</dict>
 		<key>ios-arm64/FreeTDS.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BET4WDJzQhCqLP5RLHLbmPufx04Bns3ncGgJPjqqw8o=
+			pS9nLryfZG+09wMtKisUlYi48rS0NMyFyVxxVAsWLig=
 			</data>
 		</dict>
 		<key>ios-arm64/FreeTDS.framework/Modules/module.modulemap</key>
@@ -289,14 +289,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RUz6EO4+b77D7fuA/Pme1csxJj7MnTkdiS8+9r8xXSY=
+			aFnui0lLfzX0PCIYZzowK64gzCvxjZ6iFwJDGNpo5Mw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/FreeTDS</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WO2R2iy+g0c6pFZgSHdHZVeDqpTls4lKhFl9ec7840k=
+			TFNmV7mH0A6WY9eB/RkqvJ5fPh+8nNGUaf70GUmdMag=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/bkpublic.h</key>
@@ -310,7 +310,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wi8dJ9WGi1syWG37rya+9HKb5Sw7Nnjva/60On7jenk=
+			wViNqdtqFwcOssMwT3vZfc0cGMMVdwfwLouRK4ggEck=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/cstypes.h</key>
@@ -331,7 +331,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q2PJAdEmkRi+uR5I+ygUttGXD6k+iZDz5LBdTp7TqJo=
+			9yz8tC9KEj3NTlJdenH6WpBU2P78jWJX1QNBkAViZMs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/sqlfront.h</key>
@@ -345,7 +345,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			td1FG/90YUDOsInYcKdAoyutY8KRqlKpdkOoKFVJM5k=
+			3cl9G7a62X/C+9L6CJJtIY7dAaRT+k+4SYh92PZgUf0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/syberror.h</key>
@@ -366,14 +366,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			J8yLU5AKzhkhszmpZGeNIMoLiJCFQ217z0Jd+/mGhB0=
+			CjRONfaN1hR8+XJEdc5uw9taqJM1G1Tqb36I2ESctOs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cf+KptxZsboOs9/XjgawQEtA1dWG7+a1F472ESImjpg=
+			6/pZd+eJaGXS4iiBtYAX/iLShDnE2/2Ivx6Jt+U78g8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Modules/module.modulemap</key>
@@ -394,7 +394,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qospykUDT1gEQIQyiT0Pjp12R+4hvyOLVnzbY2qrWQ4=
+			85a4YAgmnb6V+wMOiTRE0+rH5yhilRYSlMZQsD73bKE=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/FreeTDS</key>
@@ -421,7 +421,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dn3D/g5Qaj0ykEaWwB3ZzxDfZslIbNsB8pnhV8aE4Ag=
+			7ofJUW1RpnXIoKMYsbXMBuZbfynYuX1dy1+wfSGF95g=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/bkpublic.h</key>
@@ -435,7 +435,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wi8dJ9WGi1syWG37rya+9HKb5Sw7Nnjva/60On7jenk=
+			wViNqdtqFwcOssMwT3vZfc0cGMMVdwfwLouRK4ggEck=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/cstypes.h</key>
@@ -456,7 +456,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q2PJAdEmkRi+uR5I+ygUttGXD6k+iZDz5LBdTp7TqJo=
+			9yz8tC9KEj3NTlJdenH6WpBU2P78jWJX1QNBkAViZMs=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/sqlfront.h</key>
@@ -470,7 +470,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			td1FG/90YUDOsInYcKdAoyutY8KRqlKpdkOoKFVJM5k=
+			3cl9G7a62X/C+9L6CJJtIY7dAaRT+k+4SYh92PZgUf0=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/syberror.h</key>
@@ -491,7 +491,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			J8yLU5AKzhkhszmpZGeNIMoLiJCFQ217z0Jd+/mGhB0=
+			CjRONfaN1hR8+XJEdc5uw9taqJM1G1Tqb36I2ESctOs=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Modules/module.modulemap</key>
@@ -505,7 +505,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LHhb4hrFRX7LAK17pkd5MfuOcxDSESru9EuwOIo45GI=
+			GdpdauosrGKIONDnR0MsvQ/6pwC0vo2G9Jw9sI6Mo1U=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
@@ -519,7 +519,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			285syN3XQkssJsjP82QR/qHUmV0j9AGg0noxn/AvDXs=
+			/9d+j76DUtU8AW0y7c0nC3KKYTdBfnueaFkWWzhpwjY=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/Current</key>

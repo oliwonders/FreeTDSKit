@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/cspublic.h</key>
 		<data>
-		+Guvj7pd58Xwd6U7kISxnQZj/mQ=
+		AHAPFJS1f8DJFT0UMB3Qu4o4n9w=
 		</data>
 		<key>Headers/cstypes.h</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Headers/sqldb.h</key>
 		<data>
-		v1W9yRvq0/LS2E/9rXtTV+UhpeY=
+		UJB8yoOyQmVgTP0UQ/lRMQwdimQ=
 		</data>
 		<key>Headers/sqlfront.h</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Headers/sybdb.h</key>
 		<data>
-		0WYx/2hGt7vy1900dHHpHlD3DXM=
+		MdU9My2sWm2WmBOcMbpKn4BMjV4=
 		</data>
 		<key>Headers/syberror.h</key>
 		<data>
@@ -42,11 +42,11 @@
 		</data>
 		<key>Headers/tds_sysdep_public.h</key>
 		<data>
-		TOP2GTlPMawS/fNOyjoOHYpXj/Y=
+		ofojGyNSM2SoJlwQ3PE5wPFP9ZM=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		lWa4P1C6Zvcxnp4YirWbaE5PHX4=
+		PD3kmNkJOdyePeSfoyRDm2NBa0E=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,7 +70,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wi8dJ9WGi1syWG37rya+9HKb5Sw7Nnjva/60On7jenk=
+			wViNqdtqFwcOssMwT3vZfc0cGMMVdwfwLouRK4ggEck=
 			</data>
 		</dict>
 		<key>Headers/cstypes.h</key>
@@ -91,7 +91,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q2PJAdEmkRi+uR5I+ygUttGXD6k+iZDz5LBdTp7TqJo=
+			9yz8tC9KEj3NTlJdenH6WpBU2P78jWJX1QNBkAViZMs=
 			</data>
 		</dict>
 		<key>Headers/sqlfront.h</key>
@@ -105,7 +105,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			td1FG/90YUDOsInYcKdAoyutY8KRqlKpdkOoKFVJM5k=
+			3cl9G7a62X/C+9L6CJJtIY7dAaRT+k+4SYh92PZgUf0=
 			</data>
 		</dict>
 		<key>Headers/syberror.h</key>
@@ -126,7 +126,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			J8yLU5AKzhkhszmpZGeNIMoLiJCFQ217z0Jd+/mGhB0=
+			CjRONfaN1hR8+XJEdc5uw9taqJM1G1Tqb36I2ESctOs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

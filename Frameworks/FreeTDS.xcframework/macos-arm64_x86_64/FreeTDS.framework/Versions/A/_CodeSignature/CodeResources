@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		rQro2VGb0wm9kRsL1xzVQQzroRE=
+		0+V58yq+hitYWaaZUx5lWws371M=
 		</data>
 		<key>Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -26,7 +26,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wi8dJ9WGi1syWG37rya+9HKb5Sw7Nnjva/60On7jenk=
+			wViNqdtqFwcOssMwT3vZfc0cGMMVdwfwLouRK4ggEck=
 			</data>
 		</dict>
 		<key>Headers/cstypes.h</key>
@@ -47,7 +47,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q2PJAdEmkRi+uR5I+ygUttGXD6k+iZDz5LBdTp7TqJo=
+			9yz8tC9KEj3NTlJdenH6WpBU2P78jWJX1QNBkAViZMs=
 			</data>
 		</dict>
 		<key>Headers/sqlfront.h</key>
@@ -61,7 +61,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			td1FG/90YUDOsInYcKdAoyutY8KRqlKpdkOoKFVJM5k=
+			3cl9G7a62X/C+9L6CJJtIY7dAaRT+k+4SYh92PZgUf0=
 			</data>
 		</dict>
 		<key>Headers/syberror.h</key>
@@ -82,7 +82,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			J8yLU5AKzhkhszmpZGeNIMoLiJCFQ217z0Jd+/mGhB0=
+			CjRONfaN1hR8+XJEdc5uw9taqJM1G1Tqb36I2ESctOs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -96,7 +96,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LHhb4hrFRX7LAK17pkd5MfuOcxDSESru9EuwOIo45GI=
+			GdpdauosrGKIONDnR0MsvQ/6pwC0vo2G9Jw9sI6Mo1U=
 			</data>
 		</dict>
 		<key>Resources/PrivacyInfo.xcprivacy</key>
