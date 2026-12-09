@@ -53,6 +53,9 @@ NCPU="$(sysctl -n hw.logicalcpu)"
 #   P_PLIST_PLATFORM CFBundleSupportedPlatforms entry
 #   P_LAYOUT         "versioned" (macOS) or "shallow" (iOS)
 #   P_XCF_ID         the slice's directory inside the XCFramework
+#   P_DSYM           "yes" if the XCFramework carries the slice's dSYM. Not
+#                    the Simulator's: nothing symbolicates against it, and
+#                    every app that adds the package downloads it.
 platform_settings() {
     case "$1" in
         macos)
@@ -64,6 +67,7 @@ platform_settings() {
             P_PLIST_PLATFORM="MacOSX"
             P_LAYOUT="versioned"
             P_XCF_ID="macos-arm64_x86_64"
+            P_DSYM="yes"
             ;;
         ios)
             P_ARCHS="arm64"
@@ -74,6 +78,7 @@ platform_settings() {
             P_PLIST_PLATFORM="iPhoneOS"
             P_LAYOUT="shallow"
             P_XCF_ID="ios-arm64"
+            P_DSYM="yes"
             ;;
         iossimulator)
             P_ARCHS="arm64 x86_64"
@@ -84,6 +89,7 @@ platform_settings() {
             P_PLIST_PLATFORM="iPhoneSimulator"
             P_LAYOUT="shallow"
             P_XCF_ID="ios-arm64_x86_64-simulator"
+            P_DSYM="no"
             ;;
         *)
             echo "❌ Unknown platform $1"
@@ -98,6 +104,10 @@ library_in_framework() {
 }
 install_name() {
     echo "@rpath/FreeTDS.framework/$(library_in_framework)"
+}
+# Where platform $1's dSYM is built, alongside its FreeTDS.framework.
+dsym_path() {
+    echo "$BUILD_DIR/$1/FreeTDS.framework.dSYM"
 }
 
 mkdir -p "$BUILD_DIR"
@@ -143,7 +153,18 @@ build_arch() (
     local src_dir="$BUILD_DIR/src-$platform-$arch"
     local stage_dir="$BUILD_DIR/stage-$platform-$arch"
     local staged="$stage_dir$INSTALL_PREFIX"
+    # Flags from the shell (a Homebrew formula's CPPFLAGS, say) would reach
+    # both builds, and OpenSSL would record them in the library.
+    unset CFLAGS CPPFLAGS CXXFLAGS LDFLAGS
     local cflags="-arch $arch $P_MIN_FLAG"
+    # Setting CFLAGS replaces each project's own defaults, so the optimization
+    # level and debug info are given here: -O3 is OpenSSL's default, -O2
+    # FreeTDS's. -g feeds the dSYM, made once the slice is assembled.
+    # OpenSSL compiles its flags into the library (OpenSSL_version), so its
+    # debug info is kept free of this checkout's path with a flag that has no
+    # path in it; FreeTDS doesn't, so it can map the path away.
+    local openssl_cflags="$cflags -O3 -g -fdebug-compilation-dir=."
+    local freetds_cflags="$cflags -O2 -g -ffile-prefix-map=$BUILD_DIR=/freetdskit-build"
 
     if [ "$platform" = "macos" ]; then
         export MACOSX_DEPLOYMENT_TARGET
@@ -167,7 +188,7 @@ build_arch() (
     tar xzf "$BUILD_DIR/openssl-${OPENSSL_VERSION}.tar.gz" -C "$src_dir"
     (
         cd "$src_dir/openssl-${OPENSSL_VERSION}"
-        CFLAGS="$cflags" ./Configure "$openssl_target" \
+        CFLAGS="$openssl_cflags" ./Configure "$openssl_target" \
             --prefix="$INSTALL_PREFIX" \
             --openssldir="$INSTALL_PREFIX/ssl" \
             --libdir=lib \
@@ -196,7 +217,7 @@ build_arch() (
             patch -p1 --forward --batch < "$patch_file"
         done
         CC="clang" \
-        CFLAGS="$cflags" \
+        CFLAGS="$freetds_cflags" \
         CPPFLAGS="-I$staged/include" \
         LDFLAGS="$cflags -L$staged/lib" \
         ./configure \
@@ -314,6 +335,15 @@ assemble_framework() {
     done
     lipo -create "${thin_libraries[@]}" -output "$content_dir/FreeTDS"
 
+    # Debug symbols go into FreeTDS.framework.dSYM, next to the framework,
+    # which the XCFramework carries and Xcode copies into an app's archive,
+    # so crashes inside FreeTDS symbolicate. dsymutil reads them from the
+    # object files the library was linked from; strip -S then removes the
+    # references to those files (and so this checkout's path) from the
+    # library. Neither changes the library's UUIDs, which the dSYM matches.
+    dsymutil "$content_dir/FreeTDS" -o "$(dsym_path "$platform")"
+    strip -S "$content_dir/FreeTDS"
+
     # Headers are identical across arches; take them from the first build.
     # Top-level *.h only: OpenSSL installs its headers under include/openssl/,
     # and they are not part of the framework.
@@ -388,10 +418,29 @@ verify_slice() {
     fi
 
     # Nothing from this machine should be baked into the shipped binary.
-    if strings -a "$lib" | grep -q -e "$BUILD_DIR" -e "$HOME" -e "/Applications/Xcode"; then
+    local machine_paths=(-e "$BUILD_DIR" -e "$HOME" -e "/Applications/Xcode" -e "/opt/homebrew" -e "/usr/local/opt" -e "/usr/local/Cellar")
+    if strings -a "$lib" | grep -q "${machine_paths[@]}"; then
         echo "❌ Build paths found in the library:"
-        strings -a "$lib" | grep -e "$BUILD_DIR" -e "$HOME" -e "/Applications/Xcode" | sort -u | head
+        strings -a "$lib" | grep "${machine_paths[@]}" | sort -u | head
         exit 1
+    fi
+
+    # A dSYM for every architecture, matching the library's UUIDs, so
+    # App Store Connect can symbolicate; and no build paths in it either.
+    local dsym_dir="$XCFRAMEWORK/$P_XCF_ID/dSYMs"
+    if [ "$P_DSYM" = "yes" ]; then
+        local dsym_dwarf="$dsym_dir/FreeTDS.framework.dSYM/Contents/Resources/DWARF/FreeTDS"
+        [ -f "$dsym_dwarf" ] || { echo "❌ dSYM missing"; exit 1; }
+        [ "$(dwarfdump --uuid "$lib" | awk '{ print $2 }' | sort)" = "$(dwarfdump --uuid "$dsym_dwarf" | awk '{ print $2 }' | sort)" ] \
+            || { echo "❌ dSYM UUIDs don't match the library"; dwarfdump --uuid "$lib" "$dsym_dwarf"; exit 1; }
+        if strings -a "$dsym_dwarf" | grep -q -e "$BUILD_DIR" -e "$HOME"; then
+            echo "❌ Build paths found in the dSYM:"
+            strings -a "$dsym_dwarf" | grep -e "$BUILD_DIR" -e "$HOME" | sort -u | head
+            exit 1
+        fi
+        echo "    dSYM: $(dwarfdump --uuid "$dsym_dwarf" | awk '{ printf "%s %s  ", $3, $2 }')"
+    else
+        [ ! -e "$dsym_dir" ] || { echo "❌ $P_XCF_ID shouldn't carry a dSYM"; exit 1; }
     fi
 
     grep -q "dbsetltlsverify" "$framework/Headers/sybdb.h" \
@@ -430,6 +479,9 @@ xcframework_args=()
 for platform in "${PLATFORMS[@]}"; do
     assemble_framework "$platform"
     xcframework_args+=(-framework "$BUILD_DIR/$platform/FreeTDS.framework")
+    if [ "$P_DSYM" = "yes" ]; then
+        xcframework_args+=(-debug-symbols "$(dsym_path "$platform")")
+    fi
 done
 
 echo "==> Creating $XCFRAMEWORK"
