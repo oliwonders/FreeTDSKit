@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/david/dev/oliwonders/FreeTDSKit/Support/build/macos/FreeTDS.framework/Versions/A/FreeTDS'
+relocations:     []
+...

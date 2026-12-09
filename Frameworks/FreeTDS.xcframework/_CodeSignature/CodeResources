@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/FreeTDS.framework/FreeTDS</key>
 		<data>
-		d/cmxr4UcK3TNU6bkxpQ7PTepC4=
+		VyNXPbmZfak7e9E16rv/eDCbRng=
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/bkpublic.h</key>
 		<data>
@@ -64,9 +64,21 @@
 		<data>
 		gYbMoqw6+uS0D5clbzFBdqxZR6U=
 		</data>
+		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		9YGUjHN8tvDW02WtLU56rjLf8Nw=
+		</data>
+		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/DWARF/FreeTDS</key>
+		<data>
+		6drsS+/AZ81HlmLFLhErJqlEXqo=
+		</data>
+		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/aarch64/FreeTDS.yml</key>
+		<data>
+		BvR/Sh96ac1LxLvYF6Ryr2n5KMs=
+		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/FreeTDS</key>
 		<data>
-		MMCBb6GuVSQwALZij1VAMV/53/A=
+		ykNgPyt9P5xdd0W+ynOAy9+Eipk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/bkpublic.h</key>
 		<data>
@@ -126,7 +138,7 @@
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/FreeTDS</key>
 		<data>
-		shf9/Ps5aBYEoyfJbiEcm7z9ZWs=
+		etvl611406sfGAzSzWdE+fzulpA=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/bkpublic.h</key>
 		<data>
@@ -184,6 +196,22 @@
 		<data>
 		r3OpmUe5IQxcX5yrbOLBjl9Vjzk=
 		</data>
+		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		9YGUjHN8tvDW02WtLU56rjLf8Nw=
+		</data>
+		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/DWARF/FreeTDS</key>
+		<data>
+		JG7VB1mMnPyHpycXCA+NtivbjsQ=
+		</data>
+		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/aarch64/FreeTDS.yml</key>
+		<data>
+		n4RnoE78GRMrwqY7VPJbTV3H9Ms=
+		</data>
+		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/x86_64/FreeTDS.yml</key>
+		<data>
+		iCDsCzQuzmsW/p1DyTJwkNpszp4=
+		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
@@ -191,7 +219,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ttMec7PS/3baCg9if9PkfXdDNpsrBIruyzzwG3yZN0Q=
+			GXmleQ8GFymfpmYhqfFmngL+e+ge5w6OFFg24/PG6sM=
 			</data>
 		</dict>
 		<key>ios-arm64/FreeTDS.framework/Headers/bkpublic.h</key>
@@ -292,11 +320,32 @@
 			aFnui0lLfzX0PCIYZzowK64gzCvxjZ6iFwJDGNpo5Mw=
 			</data>
 		</dict>
+		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PUCZwu+ZQBLTdXlmiWKXXqzCV4XuRe9c2brTcBadTNc=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/DWARF/FreeTDS</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			sW5fWrrbyArg11Ya1kkdrIErte8qjtQ5pBp1S9uAPzo=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/aarch64/FreeTDS.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			vxfIo9HIdbdpG1SKzi5p3jeO7OOo0NJQm2wF7fwgkgs=
+			</data>
+		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/FreeTDS</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TFNmV7mH0A6WY9eB/RkqvJ5fPh+8nNGUaf70GUmdMag=
+			Np+FTOc8EkccA08l4MZ16zR0e/pFnEf2b7I770xfZcQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/bkpublic.h</key>
@@ -421,7 +470,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7ofJUW1RpnXIoKMYsbXMBuZbfynYuX1dy1+wfSGF95g=
+			6c0m9Dhl7yt8rGPBDI/IK6w556BAtbAPrOHHns/4wdw=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/bkpublic.h</key>
@@ -526,6 +575,34 @@
 		<dict>
 			<key>symlink</key>
 			<string>A</string>
+		</dict>
+		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			PUCZwu+ZQBLTdXlmiWKXXqzCV4XuRe9c2brTcBadTNc=
+			</data>
+		</dict>
+		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/DWARF/FreeTDS</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			am3IuIfxlj+dQ9Dvm9FpgoeG5p1i423rrUBl3CEHPyA=
+			</data>
+		</dict>
+		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/aarch64/FreeTDS.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			h+06H/MAwn6pMgJCATeHotZV/m2lLj82N8C7eITV7AE=
+			</data>
+		</dict>
+		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/x86_64/FreeTDS.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			WCGwB9BjWwmcpN2VzJnMiHSiNQ+yj3BjhZMPyoTT2Xc=
+			</data>
 		</dict>
 	</dict>
 	<key>rules</key>
