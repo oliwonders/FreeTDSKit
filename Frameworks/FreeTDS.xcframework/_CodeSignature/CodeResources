@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/FreeTDS.framework/FreeTDS</key>
 		<data>
-		VyNXPbmZfak7e9E16rv/eDCbRng=
+		ytBrOuRmJBkJnP0yRFqdITkc+nI=
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Headers/bkpublic.h</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Info.plist</key>
 		<data>
-		PD3kmNkJOdyePeSfoyRDm2NBa0E=
+		3UAsZpkz27O3fr1xlecOsMt/VyQ=
 		</data>
 		<key>ios-arm64/FreeTDS.framework/Modules/module.modulemap</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>ios-arm64/FreeTDS.framework/_CodeSignature/CodeResources</key>
 		<data>
-		gYbMoqw6+uS0D5clbzFBdqxZR6U=
+		C+rUZ+gXI/9s8CS0Ebq82y4foZA=
 		</data>
 		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -70,15 +70,15 @@
 		</data>
 		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/DWARF/FreeTDS</key>
 		<data>
-		6drsS+/AZ81HlmLFLhErJqlEXqo=
+		nGiB87BB4EM1PGp/C4mTVUHAfgA=
 		</data>
 		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/aarch64/FreeTDS.yml</key>
 		<data>
-		BvR/Sh96ac1LxLvYF6Ryr2n5KMs=
+		tOlMV91jWousDzqZUoHGXPJTD1Q=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/FreeTDS</key>
 		<data>
-		ykNgPyt9P5xdd0W+ynOAy9+Eipk=
+		PrSN1LMEhK4ww8A+jDjwKtARpSY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/bkpublic.h</key>
 		<data>
@@ -122,7 +122,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Info.plist</key>
 		<data>
-		cOL7GKcrY6JskzTzI41UzvxRCzY=
+		v8/EH4QY4BipMLurZ8CkoqIvt8Q=
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Modules/module.modulemap</key>
 		<data>
@@ -134,11 +134,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/_CodeSignature/CodeResources</key>
 		<data>
-		/bswes4R6veQWsGdcS6us7BR/uo=
+		uYxRb5D+UUvzOQ3NYNz09/kZL1g=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/FreeTDS</key>
 		<data>
-		etvl611406sfGAzSzWdE+fzulpA=
+		OHP08ZSDRmfL9EKRVlm8+QUltLk=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/bkpublic.h</key>
 		<data>
@@ -186,7 +186,7 @@
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Resources/Info.plist</key>
 		<data>
-		0+V58yq+hitYWaaZUx5lWws371M=
+		uhw/Nnsi3qHW6YhbfOWl0QnnMxQ=
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -194,7 +194,7 @@
 		</data>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/_CodeSignature/CodeResources</key>
 		<data>
-		r3OpmUe5IQxcX5yrbOLBjl9Vjzk=
+		r0FCEyhapFKisDqnFIlfp1CQS2g=
 		</data>
 		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Info.plist</key>
 		<data>
@@ -202,7 +202,7 @@
 		</data>
 		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/DWARF/FreeTDS</key>
 		<data>
-		JG7VB1mMnPyHpycXCA+NtivbjsQ=
+		5yl1YVN0WBZjDy+HttKCGt0liaw=
 		</data>
 		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/aarch64/FreeTDS.yml</key>
 		<data>
@@ -219,7 +219,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GXmleQ8GFymfpmYhqfFmngL+e+ge5w6OFFg24/PG6sM=
+			RI4HpTHvE3o71caBBTZbjWoengboQ5Fw4K4nlI9EXFg=
 			</data>
 		</dict>
 		<key>ios-arm64/FreeTDS.framework/Headers/bkpublic.h</key>
@@ -296,7 +296,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pS9nLryfZG+09wMtKisUlYi48rS0NMyFyVxxVAsWLig=
+			RXdTXeLv8cRo9DnpomgkP/xOOkuIUK4qif8wxxOe7FI=
 			</data>
 		</dict>
 		<key>ios-arm64/FreeTDS.framework/Modules/module.modulemap</key>
@@ -317,7 +317,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aFnui0lLfzX0PCIYZzowK64gzCvxjZ6iFwJDGNpo5Mw=
+			WtJAg9Tx11iiqPj4VWAvRBd/iQ6gp7KcqjNMxEqQLzU=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Info.plist</key>
@@ -331,21 +331,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sW5fWrrbyArg11Ya1kkdrIErte8qjtQ5pBp1S9uAPzo=
+			hyE+wnbcNKgRAg2KMnrdclxnF+F0WLNihXjIVJQR2TI=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/aarch64/FreeTDS.yml</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vxfIo9HIdbdpG1SKzi5p3jeO7OOo0NJQm2wF7fwgkgs=
+			JSrE9dJEbkBVqF2j1teqLfnJ479nUCKNyqiPpfIaBIc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/FreeTDS</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Np+FTOc8EkccA08l4MZ16zR0e/pFnEf2b7I770xfZcQ=
+			MUz3FIlYzoH2kFiSktnrClZEWMH69MICXOrv/1j/p6U=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Headers/bkpublic.h</key>
@@ -422,7 +422,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6/pZd+eJaGXS4iiBtYAX/iLShDnE2/2Ivx6Jt+U78g8=
+			CM7X5dpjre8rHjYMp1LENq0WfEwRQeW2DiXi1m6RORA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/FreeTDS.framework/Modules/module.modulemap</key>
@@ -443,7 +443,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			85a4YAgmnb6V+wMOiTRE0+rH5yhilRYSlMZQsD73bKE=
+			/VEoWLHM8G5nSuNfYrk2suUqqWK96GWeeDxyi10dYrk=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/FreeTDS</key>
@@ -470,7 +470,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6c0m9Dhl7yt8rGPBDI/IK6w556BAtbAPrOHHns/4wdw=
+			Ou1mQqttAtBvLBrjMBeQToSTfBqtwyrdc3cEnWEZBU0=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Headers/bkpublic.h</key>
@@ -554,7 +554,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GdpdauosrGKIONDnR0MsvQ/6pwC0vo2G9Jw9sI6Mo1U=
+			2XUuLXAQa0mB0beo+Maoibtb+hWtsV6SSqiuus3BVUc=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
@@ -568,7 +568,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/9d+j76DUtU8AW0y7c0nC3KKYTdBfnueaFkWWzhpwjY=
+			7AJJOPhAC45BM98oWS5hgvyR/QYsSnqjul+9g2urxgg=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/FreeTDS.framework/Versions/Current</key>
@@ -587,7 +587,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			am3IuIfxlj+dQ9Dvm9FpgoeG5p1i423rrUBl3CEHPyA=
+			LeO7IAKJ9oUT6GlJaArFJV6FEkHC8BUeSY8q9KQP8Uw=
 			</data>
 		</dict>
 		<key>macos-arm64_x86_64/dSYMs/FreeTDS.framework.dSYM/Contents/Resources/Relocations/aarch64/FreeTDS.yml</key>
