@@ -1,5 +1,5 @@
 ---
 triple:          'x86_64-apple-darwin'
-binary-path:     '/Users/david/dev/oliwonders/FreeTDSKit/Support/build/macos/FreeTDS.framework/Versions/A/FreeTDS'
+binary-path:     '/Users/runner/work/FreeTDSKit/FreeTDSKit/Support/build/macos/FreeTDS.framework/Versions/A/FreeTDS'
 relocations:     []
 ...
